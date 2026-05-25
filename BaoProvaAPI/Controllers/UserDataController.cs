@@ -1,4 +1,4 @@
-﻿using BaoProvaAPI.Models;
+using BaoProvaAPI.Models;
 using BaoProvaAPI.Services.Interfaces;
 using Microsoft.AspNetCore.Mvc;
 using System.Text.Json;
